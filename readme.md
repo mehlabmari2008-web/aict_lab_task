@@ -1,6 +1,6 @@
 # Airline Management System Lab
-Name: [your name]
-Course: [course name]
+Name: Mehlab
+Course: AICT
 
 ## Files
 - Airline_Management_System.xlsx: dataset, formulas, findings, charts and recommendations

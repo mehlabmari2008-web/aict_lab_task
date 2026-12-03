@@ -6,7 +6,7 @@ Course: AICT
 - Airline_Management_System.xlsx: dataset, formulas, findings, charts and recommendations
 
 ## Summary
--Total passengers: 2,262 across 20 flights. 14 were completed, 4 were delayed and 2 were cancelled.
+- Total passengers: 2,262 across 20 flights. 14 were completed, 4 were delayed and 2 were cancelled.
 
 - Load factor: 87.7%. This counts only the flights that flew, which is 2,580 seats.
 
